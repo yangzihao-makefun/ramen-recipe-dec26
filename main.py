@@ -34,3 +34,4 @@ if __name__ == "__main__":
 
 # Second revision Dec 26: times and seasoning rechecked;
 # black garlic oil stays the closing trick.
+# Third pass Dec 26: ran it, output unchanged.
